@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fcfaf6">
+  <meta name="description" content="我是 Charles Hu，一名通信工程学生，也是一名导生。">
+  <title>Charles Hu｜个人主页</title>
+  <link rel="icon" href="./assets/images/mark.svg" type="image/svg+xml">
+  <script>
+    try {
+      const theme = localStorage.getItem('charles-homepage-theme');
+      if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
+    } catch {}
+    if (!document.documentElement.dataset.theme) document.documentElement.dataset.theme =
+      matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  </script>
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/profile.css">
+  <script defer src="./assets/js/main.js"></script>
+</head>
+<body id="top" class="homepage">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header>
+    <div class="header-inner wrap">
+      <a class="brand" href="#top" aria-label="Charles Hu 个人主页"><svg viewBox="0 0 196 66" width="144" height="49" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <g transform="rotate(-6 91 32)">
+    <path stroke-width="3.2" d="M40 22C54 4 36 1 18 17-1 34 3 54 26 43Q45 34 56 12C60 4 57 2 51 12L34 44C44 31 57 22 52 32S46 51 66 33"/>
+    <path stroke-width="2.75" d="M76 29C77 21 61 29 60 39S71 37 76 28C68 48 76 41 86 29Q92 19 85 24C81 30 90 27 96 26Q83 48 101 36C111 28 122 8 119 6C115 4 96 36 101 39S126 27 119 26C110 26 103 52 133 29C136 27 141 24 141 26C141 29 126 27 134 34C140 39 130 43 127 39Q135 39 150 32"/>
+    <path stroke-width="3.25" d="M147 19Q159 3 163 11Q152 26 144 44M178 10Q165 29 161 44M143 30L180 24M178 30C161 56 184 36 189 29C180 43 184 43 194 36"/>
+    <path stroke-width="1.9" d="M14 57Q73 42 165 49Q110 45 64 54"/>
+  </g>
+</svg></a>
+      <nav aria-label="主导航">
+        <a href="./resources.html">学习分享</a>
+        <a href="#top" aria-current="location">首页</a>
+        <a href="#about">关于我</a>
+      </nav>
+      <button type="button" class="theme" aria-label="切换外观">
+        <svg class="moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.7A9 9 0 0 1 10.3 3.5a8.7 8.7 0 1 0 10.2 10.2Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="hero-inner">
+        <div class="intro">
+          <p class="greeting"><svg aria-hidden="true" viewBox="0 0 42 43" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M26 23 15 6m20 16 1-13M20 32 3 28" stroke-width="3.7"/><path d="m25 24-9-16m18 12 2-8M21 33l-16-5" stroke-width="1.25"/></svg>你好，我是</p>
+          <h1 id="name"><span data-name>Charles Hu</span><span class="period" aria-hidden="true">.</span></h1>
+          <p class="identity">一名通信工程学生，也是一名导生。</p>
+          <div class="hero-actions">
+            <a class="primary" href="./resources.html">学习分享<svg class="arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+            <a class="secondary" href="#about">认识我<svg class="arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+          </div>
+        </div>
+        <figure class="portrait">
+          <picture class="portrait-ink"><source media="(forced-colors: active)" srcset="./assets/images/portrait-signature.png"><img src="./assets/images/portrait-ink.png" alt="Charles Hu 的素描签名" width="1680" height="2015" fetchpriority="high"></picture>
+          <svg class="annotation" viewBox="0 0 154 122" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+            <g stroke-width="2.5" transform="rotate(-10 105 32)">
+              <path pathLength="1" d="M66 29Q61 38 60 47Q74 25 75 32L71 45Q87 25 85 34Q79 53 98 36C116 26 97 24 94 38Q91 53 114 36M132 13L123 36M120 44L119 46"/>
+              <path pathLength="1" d="M77 55Q103 49 129 51" stroke-width="1.4"/>
+            </g>
+            <path pathLength="1" d="M111 64C100 94 53 98 15 76M36 74 13 75Q18 87 28 96" stroke-width="2.1"/>
+          </svg>
+        </figure>
+      </div>
+      <div class="lake" aria-hidden="true"><div class="shore"></div><svg class="birds" viewBox="0 0 166 78" aria-hidden="true" fill="currentColor">
+  <path d="M8 41Q20 39 26 45Q31 35 46 33C37 36 31 41 28 48Q27 51 25 48Q19 43 8 41Z"/>
+  <path d="M64 19Q78 15 84 21Q92 10 111 10C97 12 89 18 86 24C85 26 83 25 82 24Q78 19 64 19Z"/>
+  <path d="M97 54Q105 53 110 58Q117 52 128 53Q118 54 111 61Q108 57 97 54Z"/>
+  <path d="M145 27Q151 23 155 25Q159 19 166 19Q160 21 156 27Q152 25 145 27Z"/>
+</svg></div>
+    </section>
+    <section class="profile" id="about" aria-labelledby="about-title" tabindex="-1">
+      <div class="about">
+      <div class="letter">
+        <div class="window-art" aria-hidden="true">
+  <div class="glass"><div class="orb"></div><svg class="birds" viewBox="0 0 166 78" aria-hidden="true" fill="currentColor">
+  <path d="M8 41Q20 39 26 45Q31 35 46 33C37 36 31 41 28 48Q27 51 25 48Q19 43 8 41Z"/>
+  <path d="M64 19Q78 15 84 21Q92 10 111 10C97 12 89 18 86 24C85 26 83 25 82 24Q78 19 64 19Z"/>
+  <path d="M97 54Q105 53 110 58Q117 52 128 53Q118 54 111 61Q108 57 97 54Z"/>
+  <path d="M145 27Q151 23 155 25Q159 19 166 19Q160 21 156 27Q152 25 145 27Z"/>
+</svg><div class="vista"></div></div>
+  <svg class="frame" viewBox="0 0 360 320" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M71 272V46Q179 42 289 46L290 272M67 271L66 39L293 40L294 270M70 48L71 269L287 270L287 44" stroke-width="1.4"/>
+    <path d="M76 47L77 264H282L283 48ZM72 134L284 133M74 137H287M178 48L179 265L183 266L182 46M65 41L57 44V271M299 272L298 41M68 271L31 276L33 282L323 281L326 275L292 271ZM32 276L325 275M47 283L50 287L303 286V282"/>
+    <path d="M71 46L10 14L14 298L72 269Z M66 49L16 23L19 288L67 264Z M19 128L67 136L67 140L19 134Z M289 46L347 14L343 297L288 270ZM293 50L341 24L338 288L294 264ZM294 135L339 129V134L294 140Z" stroke-width="1.6" fill="var(--paper)" fill-rule="evenodd"/>
+    <path d="M11 14L6 17L10 296L14 298M347 14L352 17L348 295L343 297M69 47L13 18L17 291L68 266M290 48L344 18L341 293L292 266M23 118L54 66M34 109L45 89M43 234L59 200M314 210L333 173M303 225L331 166M302 102L327 55M301 92L320 56M40 289H312M84 294L280 292M216 297L275 295M94 34L279 36M63 19L62 39M305 50L303 13" opacity=".45"/>
+    <path d="M14 301L72 272M325 291L310 287M53 284L66 279M39 293L63 280M301 278L322 288M15 285L14 203M345 211L345 144M20 63L20 29L41 39M337 62L337 31L323 38M293 258L339 282M72 140L179 140M183 262L282 260M68 60L66 166M178 141L176 259M31 285H52M87 48L167 49" opacity=".8"/>
+  </svg>
+</div>
+        <div class="prose">
+          <p class="eyebrow" lang="en">01 &nbsp; / &nbsp; ABOUT ME</p>
+          <h2 id="about-title">关于我<span aria-hidden="true">。</span></h2>
+          <nav class="chapter-links" aria-label="关于我目录">
+            <a href="#education">教育经历</a>
+            <a href="#honors">获奖与经历</a>
+            <a href="#beyond">课表之外</a>
+          </nav>
+          <p class="lede">叫我 Charles 就好。</p>
+          <div class="bio">
+            <p>我在广州读完中学，2024 年来到海南。现在是电子科技大学格拉斯哥海南学院通信工程专业的大三学生。</p>
+            <p>作为导生，我会和刚入学的同学分享自己的经验，帮他们尽快适应大学生活。</p>
+            <p>最难忘的，还是和同事一起在学生会堂迎新，还有和同学一块儿吃烧烤、吹水。</p>
+          </div>
+          <div class="details"></div>
+          <div class="connections"></div>
+        </div>
+      </div>
+      <blockquote><p>我只是来给你的窗上装好玻璃，<span>冬天的风就要来了。</span></p><cite>—— <span data-name>Charles Hu</span></cite></blockquote>
+      </div>
+
+      <section id="education" class="chapter education" aria-labelledby="education-title" tabindex="-1">
+        <div class="section-head">
+          <p class="eyebrow" lang="en">02 &nbsp; / &nbsp; EDUCATION</p>
+          <h3 id="education-title">教育经历<span aria-hidden="true">。</span></h3>
+        </div>
+        <ol class="timeline">
+          <li>
+            <div class="stamp" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M10 34h28M13 34V20h22v14M10 20l14-9 14 9M18 34V24h12v10M11 39h26" stroke-width="1.5"/><path d="M22 17h4m-10 7h2m16 0h2" stroke-width="1.3"/></svg></div>
+            <p class="years">2018–2021</p>
+            <h4>广州市华师附中新世界学校</h4>
+            <p class="school-meta">初中 · 广州</p>
+          </li>
+          <li>
+            <div class="stamp" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M7 37h34M10 37V21l14-10 14 10v16M17 37V25h14v12M15 20h18M9 39h30" stroke-width="1.55"/><path d="M13 24h1m20 0h1m-9-3h3m-9-5h8" stroke-width="1.4"/></svg></div>
+            <p class="years">2021–2024</p>
+            <h4>华南师范大学附属中学<span>（石牌校区）</span></h4>
+            <p class="school-meta">高中 · 广州</p>
+          </li>
+          <li>
+            <div class="stamp" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M24 9l18 9-18 9-18-9 18-9Zm-12 15v9q12 9 24 0v-9M40 20v12" stroke-width="1.6"/><path d="M15 35v5m18-5v5m-16 0h14M24 12v12" stroke-width="1.35"/></svg></div>
+            <p class="years">2024–2028</p>
+            <h4>UESTC<span lang="en">Glasgow College Hainan</span></h4>
+            <p class="school-meta">大学 · 海南 · 大三<br><span lang="en">Communication Engineering</span></p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="honors" class="chapter honors" aria-labelledby="honors-title" tabindex="-1">
+        <div class="section-head">
+          <p class="eyebrow" lang="en">03 &nbsp; / &nbsp; AWARDS &amp; EXPERIENCE</p>
+          <h3 id="honors-title">获奖与经历<span aria-hidden="true">。</span></h3>
+        </div>
+        <ul class="honor-grid">
+          <li>
+            <span class="medal" aria-hidden="true"><svg viewBox="0 0 58 72" fill="none"><path d="m15 2 14 22L8 37 2 11zM43 2 30 24l21 13 5-26z" fill="#7387b6" stroke="#526893"/><circle cx="29" cy="43" r="19" fill="#d5b267" stroke="#957338" stroke-width="1.4"/><circle cx="29" cy="43" r="15" fill="none" stroke="#f9edcc" stroke-width="1.3"/><path d="m29 31 3.2 7 7.5.7-5.6 5 1.6 7.3-6.7-3.8-6.7 3.8 1.6-7.3-5.6-5 7.5-.7Z" fill="#fff1ca" stroke="#9c793d" stroke-width=".7"/></svg></span>
+            <p class="honor-class" lang="en">Scholarship</p>
+            <h4>国家奖学金</h4>
+            <p class="award-mark">2026 年</p>
+          </li>
+          <li>
+            <span class="laurel" aria-hidden="true"><svg viewBox="0 0 56 66" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M28 60C10 51 5 32 11 10m17 50c18-9 23-28 17-50"/><path d="M11 15q8 0 9 7-9 1-9-7Zm3 13q8-2 11 4-7 4-11-4Zm7 13q8-3 12 3-6 6-12-3Zm24-26q-8 0-9 7 9 1 9-7Zm-3 13q-8-2-11 4 7 4 11-4Zm-7 13q-8-3-12 3 6 6 12-3Z"/><circle cx="28" cy="32" r="10"/><path d="M34 27H22L31 32L22 37H34" stroke-width="1.6"/></svg></span>
+            <p class="honor-class" lang="en">Mathematics</p>
+            <h4>全国大学生数学竞赛</h4>
+            <p class="award-mark">省级一等奖</p>
+          </li>
+          <li>
+            <span class="laurel quote-laurel" aria-hidden="true"><svg viewBox="0 0 56 66" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M28 59C10 50 6 31 11 9m17 50c18-9 22-28 17-50M10 14q8 0 10 7-10 1-10-7Zm4 14q8-2 11 4-7 4-11-4Zm7 13q8-3 12 3-7 6-12-3Zm25-27q-8 0-10 7 10 1 10-7Zm-4 14q-8-2-11 4 7 4 11-4Zm-7 13q-8-3-12 3 7 6 12-3Z"/></svg></span>
+            <p class="honor-class" lang="en">FLTRP Cup</p>
+            <h4>外研社杯</h4>
+            <p class="award-mark">全国铜奖</p>
+          </li>
+        </ul>
+        <div class="peer-strip">
+          <div class="peer-icon" aria-hidden="true"><svg viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 14q0-3 4-3h32q4 0 4 3v24q0 3-4 3H22l-10 6v-6h-1q-4 0-4-3Z"/><path d="M15 21h23M15 27h17M15 33h19"/><path d="M37 30l3 3 7-8" stroke-width="2"/></svg></div>
+          <p>曾任格拉斯哥海南学院<strong>朋辈讲师团负责人</strong></p>
+        </div>
+      </section>
+
+      <section id="beyond" class="chapter beyond" aria-labelledby="beyond-title" tabindex="-1">
+        <div class="section-head">
+          <p class="eyebrow" lang="en">04 &nbsp; / &nbsp; AFTER CLASS</p>
+          <h3 id="beyond-title">课表之外<span aria-hidden="true">。</span></h3>
+        </div>
+        <div class="media-ledger">
+          <section class="media-column voices" aria-labelledby="voices-title">
+            <p class="media-label" id="voices-title">耳机里 &nbsp; / &nbsp; MUSIC</p>
+            <article class="media-card track-card christmas-track">
+              <div class="media-art christmas-art" aria-hidden="true">
+                <svg viewBox="0 0 520 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M0 0h520v180H0z" fill="#192b36"/>
+                  <path d="M20 18h480v118H20z" stroke="#e4c99d" stroke-opacity=".7"/>
+                  <path d="M258 18v118M20 77h480" stroke="#e4c99d" stroke-opacity=".42"/>
+                  <path d="M37 118c29-34 58-29 84-4 29-36 60-39 86-4 27-25 58-23 80 4 25-34 54-31 82 1 29-31 56-26 91 3v18H37z" fill="#263d48"/>
+                  <circle cx="411" cy="47" r="13" fill="#a44737" stroke="#efc6a1" stroke-width="2"/>
+                  <path d="M411 34V21m-5 0h10M0 154c75-9 144 9 222 0s142-9 298 1M0 164c69-6 145 8 223 0s155-8 297 2" stroke="#d8e4e4" stroke-opacity=".42"/>
+                  <path d="M74 33v7m38 19v5m109-24v7m167 54v7m51-43v6m-339 44v5" stroke="#f3f0e7" stroke-linecap="round" stroke-opacity=".72"/>
+                </svg>
+                <span class="art-caption">DECEMBER / WINDOW LIGHT</span>
+              </div>
+              <div class="media-card-copy">
+                <p class="media-byline">陈奕迅 <span lang="en">EASON CHAN</span></p>
+                <h4 lang="en">Lonely Christmas</h4>
+              </div>
+            </article>
+            <article class="media-card track-card fireworks-track">
+              <div class="media-art fireworks-art" aria-hidden="true">
+                <svg viewBox="0 0 520 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M0 0h520v180H0z" fill="#22283c"/>
+                  <path d="M0 109c48-12 92-10 141 0 61 12 111-3 166-9 65-8 122 7 213 1v79H0z" fill="#323e55"/>
+                  <path d="M0 137c60-7 92-5 145 0 68 7 124-8 184-7 64 1 113 13 191 8M0 155c62-7 111 4 176 0s106-11 170-5 110 6 174 1" stroke="#a5afbd" stroke-opacity=".42"/>
+                  <circle cx="358" cy="59" r="3" fill="#f5d5a1"/>
+                  <path d="M358 19v25m0 30v25m-40-40h25m30 0h25m-68-28 18 18m22 21 18 18m0-57-18 18m-22 21-18 18M94 43v13m0 18v13M76 65h12m12 0h12M80 51l9 9m10 10 9 9m0-28-9 9m-10 10-9 9" stroke="#f6c48e" stroke-linecap="round" stroke-width="1.5"/>
+                  <path d="M52 121c19-6 33-5 51 1m86 9c17-5 34-4 54 0m160-14c28-7 47-4 71 2" stroke="#cad4dc" stroke-opacity=".62" stroke-linecap="round"/>
+                </svg>
+                <span class="art-caption">LATE SUMMER / LAST FIREWORKS</span>
+              </div>
+              <div class="media-card-copy">
+                <p class="media-byline">颜人中 <span>ELE YAN</span></p>
+                <h4>夏夜最后的烟火</h4>
+              </div>
+            </article>
+          </section>
+          <section class="media-column films" aria-labelledby="films-title">
+            <p class="media-label" id="films-title">喜欢的电影 &nbsp; / &nbsp; FILM</p>
+            <article class="media-card film-card sunrise-card">
+              <div class="media-art sunrise-art" aria-hidden="true">
+                <svg viewBox="0 0 520 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M0 0h520v180H0z" fill="#b8c2ca"/>
+                  <path d="M0 115h520v65H0z" fill="#d8d5ca"/>
+                  <path d="M0 132c91-9 180-7 266 0 91 8 172 4 254-3" stroke="#8d9aa3" stroke-opacity=".55"/>
+                  <path d="M30 112V72h42v40m8 0V48h57v64m10 0V64h43v48m160 0V58h45v54m11 0V39h62v73m10 0V72h30v40" stroke="#566570" stroke-width="2"/>
+                  <path d="M91 59h12m-12 12h12m-12 12h12m286-28h12m-12 12h12m-12 12h12m-12 12h12" stroke="#f4e7ce" stroke-width="3"/>
+                  <path d="M224 73c-10 8-15 22-14 39m14-39c8 5 12 16 10 28m40-34c10 8 15 22 14 39m-14-39c-8 5-12 16-10 28" stroke="#293b4b" stroke-width="3" stroke-linecap="round"/>
+                  <circle cx="218" cy="60" r="7" fill="#293b4b"/><circle cx="280" cy="55" r="7" fill="#293b4b"/>
+                  <path d="M0 156h520" stroke="#fff" stroke-opacity=".65"/>
+                </svg>
+                <span class="art-caption">JESSE &amp; CÉLINE / VIENNA</span>
+              </div>
+              <div class="media-card-copy">
+                <p class="media-byline">两个主角，一座城，一段长谈</p>
+                <h4>爱在黎明破晓时</h4>
+                <p class="film-original" lang="en">Before Sunrise <span>1995</span></p>
+              </div>
+            </article>
+            <article class="media-card film-card love-card">
+              <div class="media-art love-art" aria-hidden="true">
+                <svg viewBox="0 0 520 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M0 0h520v180H0z" fill="#efe6d9"/>
+                  <path d="M0 143h520v37H0z" fill="#d8cbbb"/>
+                  <path d="m87 37 72 49m-7-51L90 90" stroke="#8b5648" stroke-width="4" stroke-linecap="round"/>
+                  <circle cx="119" cy="69" r="5" fill="#8b5648"/>
+                  <path d="M188 105c0-22 13-37 31-37s31 15 31 37v29h-62z" fill="#a3453b" stroke="#71372f" stroke-width="2"/>
+                  <ellipse cx="219" cy="105" rx="31" ry="11" fill="#c97562" stroke="#71372f" stroke-width="2"/>
+                  <path d="M188 105v27c0 10 62 10 62 0v-27" stroke="#71372f" stroke-width="2"/>
+                  <path d="M286 111c0-18 11-30 27-30s27 12 27 30v23h-54z" fill="#617786" stroke="#415662" stroke-width="2"/>
+                  <ellipse cx="313" cy="111" rx="27" ry="9" fill="#95a6af" stroke="#415662" stroke-width="2"/>
+                  <path d="M286 111v21c0 9 54 9 54 0v-21" stroke="#415662" stroke-width="2"/>
+                  <path d="M364 60v67m-11-67h22m-11 22h19m-19 22h-16" stroke="#8b5648" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M29 25h8m-4-4v8m441 13h8m-4-4v8m-37 81h8m-4-4v8" stroke="#a3453b" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <span class="art-caption">SAM / THE DRUMS</span>
+              </div>
+              <div class="media-card-copy">
+                <p class="media-byline">你喜欢的角色 <span>SAM</span></p>
+                <h4>真爱至上</h4>
+                <p class="film-original" lang="en">Love Actually <span>2003</span></p>
+              </div>
+            </article>
+          </section>
+        </div>
+      </section>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© <span data-name>Charles Hu</span><time datetime="2026-12-30">更新于 2026-12-30</time></span>
+    <span class="connections"></span>
+    <a href="#top">回到顶部<svg class="arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+  </footer>
+</body>
+</html>

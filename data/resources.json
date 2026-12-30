@@ -1,0 +1,10 @@
+{
+  "categories": [
+    { "id": "newcomer", "label": "新生入门" },
+    { "id": "course", "label": "课程与方法" },
+    { "id": "practice", "label": "技能与实践" }
+  ],
+  "items": [],
+  "paths": [],
+  "articles": []
+}

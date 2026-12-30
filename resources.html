@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fcfaf6">
+  <meta name="description" content="Charles Hu 整理的学习资料、学习路径与经验文章。">
+  <title>学习分享｜Charles Hu</title>
+  <link rel="icon" href="./assets/images/mark.svg" type="image/svg+xml">
+  <script>
+    try {
+      const theme = localStorage.getItem('charles-homepage-theme');
+      if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
+    } catch {}
+    if (!document.documentElement.dataset.theme) document.documentElement.dataset.theme =
+      matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  </script>
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <script defer src="./assets/js/main.js"></script>
+  <script defer src="./assets/js/library.js"></script>
+</head>
+<body id="top" class="library">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header>
+    <div class="header-inner wrap">
+      <a class="brand" href="./index.html" aria-label="Charles Hu 个人主页"><svg viewBox="0 0 196 66" width="144" height="49" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <g transform="rotate(-6 91 32)">
+    <path stroke-width="3.2" d="M40 22C54 4 36 1 18 17-1 34 3 54 26 43Q45 34 56 12C60 4 57 2 51 12L34 44C44 31 57 22 52 32S46 51 66 33"/>
+    <path stroke-width="2.75" d="M76 29C77 21 61 29 60 39S71 37 76 28C68 48 76 41 86 29Q92 19 85 24C81 30 90 27 96 26Q83 48 101 36C111 28 122 8 119 6C115 4 96 36 101 39S126 27 119 26C110 26 103 52 133 29C136 27 141 24 141 26C141 29 126 27 134 34C140 39 130 43 127 39Q135 39 150 32"/>
+    <path stroke-width="3.25" d="M147 19Q159 3 163 11Q152 26 144 44M178 10Q165 29 161 44M143 30L180 24M178 30C161 56 184 36 189 29C180 43 184 43 194 36"/>
+    <path stroke-width="1.9" d="M14 57Q73 42 165 49Q110 45 64 54"/>
+  </g>
+</svg></a>
+      <nav aria-label="主导航">
+        <a href="./resources.html" aria-current="page">学习分享</a>
+        <a href="./index.html#top">首页</a>
+        <a href="./index.html#about">关于我</a>
+      </nav>
+      <button type="button" class="theme" aria-label="切换外观">
+        <svg class="moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.7A9 9 0 0 1 10.3 3.5a8.7 8.7 0 1 0 10.2 10.2Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="shelf" id="main">
+    <h1>学习分享</h1>
+    <nav class="sections" aria-label="内容类型">
+      <a href="#resources" aria-current="location">学习资料</a>
+      <a href="#paths">学习路径</a>
+      <a href="#articles">经验文章</a>
+    </nav>
+    <div class="filters" role="group" aria-label="按主题筛选"></div>
+    <section id="results" aria-label="学习资料" aria-live="polite" aria-busy="true">
+      <div class="empty"><svg class="notebook" viewBox="0 0 180 115" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-6 90 65)">
+<path d="M12 43L70 26Q84 23 92 30Q101 22 150 31L166 88Q127 77 90 96Q80 89 19 102ZM12 45L8 49L15 106L83 99Q90 104 98 100Q113 86 172 93L154 36L151 36"/>
+<path d="M13 47L20 98Q71 84 90 94L92 30L96 89Q125 73 163 84M15 50L10 50M15 64L21 95Q72 83 83 90M92 33Q100 26 147 33L157 79M13 101L19 102M99 96Q125 83 169 90M97 31L115 29L120 62L110 52L106 61L102 30" />
+<path d="M26 49L71 37M26 56L78 43M28 63L74 52M28 70L79 59M29 78L65 69M124 42Q134 40 144 43M126 48L146 50M123 55L147 56M123 62Q131 60 144 62M107 73Q121 67 138 68M4 108L51 107M112 98L164 98" opacity=".58"/>
+<path d="M39 27L30 19M50 23L46 8M60 18L62 11M106 33L110 52L115 54L111 31Z" fill="currentColor" />
+</g></svg><p>资料正在整理中。</p></div>
+    </section>
+    <div class="suggestions" hidden>
+      <h2>没有找到你需要的内容？</h2>
+      <p>可以告诉我你在学什么，或者卡在哪一步。</p>
+      <div class="connections"></div>
+    </div>
+  </main>
+  <footer class="wrap">
+    <span>© <span data-name>Charles Hu</span><time datetime="2026-12-30">更新于 2026-12-30</time></span>
+    <span class="connections"></span>
+    <a href="./index.html#top">返回主页<svg class="arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+  </footer>
+  <script id="offline-data" type="application/json">{"categories": [{"id": "newcomer", "label": "新生入门"}, {"id": "course", "label": "课程与方法"}, {"id": "practice", "label": "技能与实践"}], "items": [], "paths": [], "articles": []}</script>
+</body>
+</html>
