@@ -7,6 +7,7 @@ let category = 'all';
 let data;
 const published = item => item && item.status === 'published' && hasText(item.title);
 function message(text) {
+  emptyState.hidden = false;
   emptyState.querySelector('p').textContent = text;
   results.replaceChildren(emptyState);
   results.setAttribute('aria-busy','false');
@@ -99,6 +100,6 @@ if (location.protocol === 'file:') {
   prepare(JSON.parse(document.getElementById('offline-data').textContent));
 } else {
   readData('resources').then(prepare).catch(() => {
-    message('暂时无法加载学习分享，请稍后刷新页面。');
+    prepare(JSON.parse(document.getElementById('offline-data').textContent));
   });
 }

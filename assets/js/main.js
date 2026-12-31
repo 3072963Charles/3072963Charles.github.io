@@ -24,6 +24,7 @@ function webUrl(value, absolute = false) {
   if (!hasText(value) || value.trim().startsWith('#')) return null;
   try {
     const url = absolute ? new URL(value) : new URL(value, document.baseURI);
+    if (!absolute && location.protocol === 'file:' && value.startsWith('./') && url.protocol === 'file:') return url;
     return /^https?:$/.test(url.protocol) ? url : null;
   } catch { return null; }
 }
@@ -149,7 +150,9 @@ followPointer();
 
 function fillProfile(site) {
   const name = hasText(site.displayName) ? site.displayName.trim() : 'Charles Hu';
-  document.title = library ? '学习分享｜' + name : site.siteTitle || name;
+  const articleTitle = $('main article h1');
+  if (articleTitle) document.title = articleTitle.textContent + '｜' + name;
+  else document.title = library ? '学习分享｜' + name : site.siteTitle || name;
   all('[data-name]').forEach(el => el.textContent = name);
   $('.brand').setAttribute('aria-label', name + ' 个人主页');
   if (!library) {
