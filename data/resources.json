@@ -4,7 +4,21 @@
     { "id": "course", "label": "课程与方法" },
     { "id": "practice", "label": "技能与实践" }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "uestc-past-papers",
+      "title": "成电往年试卷去哪找？",
+      "summary": "一张表汇总 19 个往年卷检索入口，标明资料类型和使用条件。按课名或课程代码生成搜索式，再核对卷面和考试范围。",
+      "category": "course",
+      "audience": "成电本科生",
+      "format": "检索指南",
+      "origin": "curated",
+      "url": "./past-papers.html",
+      "updatedAt": "2026-12-31",
+      "featured": true,
+      "status": "published"
+    }
+  ],
   "paths": [],
   "articles": []
 }
